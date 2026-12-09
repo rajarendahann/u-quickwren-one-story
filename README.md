@@ -1,6 +1,6 @@
 # One Line, One Whole Story
 
-This repository contains a micro-fiction entry for the bounty.
+This repository contains a concise microfiction submission for the bounty.
 The story captures a lifetime of mechanical creation in a single sentence.
 
 ## Usage
